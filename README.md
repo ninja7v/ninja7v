@@ -12,11 +12,13 @@
 
 ### 👨‍💻 Working on (spare time):
 - Experimenting with AI automation tools, especially OpenClaw, coding agents and MCP servers.
+- rubiks-cube-4x4-49-moves - A proof to bound the 4x4x4 Rubik's cube god number to 49 (private repo). (Rust)
+- icemsurf-toolbox - for the ICEM Surf (class-A design software) to enable AI agents workflow, browser display and much more (private repo). (Rust)
 - [superhero](https://ninja7v.github.io/superhero-site) — Control your computer with your eyes, face and voice, using an ordinary webcam and microphone. Private and offline. (Python)
-- [fromversionzero](https://github.com/ninja7v/fromversionzero) — Turn product timelines into animated evolution videos. (Python)
 
-Maintaining other contributions:
-- [freecad-skill](https://clawhub.ai/ninja7v/freecad-skill) — Generate and modify parametric parts from a chatbot with AI agents. (Python)
+Other projects (still maintaining):
+- [freecad-skill](https://clawhub.ai/ninja7v/freecad-skill) — Generate and modify FreeCAD parametric parts with AI agents. (Python)
 - [TopoptComec](https://github.com/ninja7v/TopoptComec) — Topology optimization for compliant mechanisms. (Python)
+- [fromversionzero](https://github.com/ninja7v/fromversionzero) and [fromversionzero-data](https://github.com/ninja7v/fromversionzero-data) — Turn product timelines into animated evolution videos. (Python)
 - [openclaw-installer](https://github.com/ninja7v/openclaw-installer) — Interactive, hardware-aware installation package generator for OpenClaw. (Python)
 - [TrafficFlow](https://github.com/ninja7v/TrafficFlow) — Traffic simulation engine. (C++)
